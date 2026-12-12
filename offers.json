@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-12",
  "app": "MAS Deals & Coupons",
  "banners": [
@@ -47,6 +47,20 @@
   }
  ],
  "offers": [
+  {
+   "id": "telda-fwlapib",
+   "program": "telda",
+   "cat": "bank",
+   "title_ar": "تيلدا — كارت دفع إلكتروني",
+   "title_en": "Telda - prepaid payment card",
+   "desc_ar": "كارت فيزا مسبق الدفع من تيلدا، التسجيل بالبطاقة الشخصية من داخل التطبيق، والكارت مجاني عند أول إصدار حسب العرض الحالي. التسجيل برمز الدعوة يسرّع الإصدار.",
+   "desc_en": "A Telda prepaid Visa card. You sign up with your national ID inside the app, and the card is free on first issue under the current offer. Signing up with the invite code speeds up issuance.",
+   "price": "",
+   "old_price": "",
+   "image": "",
+   "code": "FWLAPIB",
+   "url": "https://referrals.telda.app/#/FWLAPIB"
+  },
   {
    "id": "temu-30",
    "program": "temu",
