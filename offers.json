@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-12",
  "app": "MAS Deals & Coupons",
  "banners": [
@@ -53,8 +53,8 @@
    "cat": "bank",
    "title_ar": "تيلدا — كارت دفع إلكتروني",
    "title_en": "Telda - prepaid payment card",
-   "desc_ar": "كارت فيزا مسبق الدفع من تيلدا، التسجيل بالبطاقة الشخصية من داخل التطبيق، والكارت مجاني عند أول إصدار حسب العرض الحالي. التسجيل برمز الدعوة يسرّع الإصدار.",
-   "desc_en": "A Telda prepaid Visa card. You sign up with your national ID inside the app, and the card is free on first issue under the current offer. Signing up with the invite code speeds up issuance.",
+   "desc_ar": "كارت فيزا مسبق الدفع من تيلدا. سجّل بكود الدعوة FWLAPIB، واستخرج الكارت، واعمل مشتريات بقيمة ٣٠٠ جنيه لتفعيل مكافأة الإحالة البالغة ٣٠٠ جنيه.",
+   "desc_en": "A Telda prepaid Visa card. Sign up with the invite code FWLAPIB, get the card issued, then make purchases worth EGP 300 to activate the EGP 300 referral reward.",
    "price": "",
    "old_price": "",
    "image": "",
