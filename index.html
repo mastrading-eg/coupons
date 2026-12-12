@@ -26,13 +26,16 @@ h3{margin:0;font-size:15px}p.desc{margin:0;font-size:12px;color:var(--muted)}
 .sh.fb{border-color:#1877f2;color:#1877f2}
 footer{max-width:900px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:12px}
 .err{color:#e88;text-align:center;padding:30px}
+.promo{display:block;text-decoration:none;border:1px solid #6b5a22;background:linear-gradient(135deg,#241d08,#121216);border-radius:14px;padding:12px 14px;margin:0 0 16px;color:var(--ink)}
+.promo b{color:var(--gold2);display:block;font-size:15px;margin-bottom:3px}
+.promo span{color:var(--muted);font-size:12px}
 </style></head><body>
 <header><img src="icon.png" alt=""><h1>عروض وكوبونات</h1><p>تيمو • علي إكسبريس • طيران وتأجير سيارات — روابط أفلييت وأكواد خصم</p></header>
-<main><div class="grid" id="grid"><p class="err">جاري تحميل العروض…</p></div></main>
+<main><a class="promo" href="telda-fwlapib.html"><b>مقال جديد: كود خصم تيلدا FWLAPIB — كارت فيزا ومكافأة ٣٠٠ جنيه</b><span>خطوات التسجيل بالكود، شرط المشتريات ٣٠٠ جنيه، والرسوم الحالية ←</span></a><div class="grid" id="grid"><p class="err">جاري تحميل العروض…</p></div></main>
 <footer><p>الصفحة والتطبيق بيعرضوا عروض من برامج أفلييت (تيمو، علي إكسبريس، Travelpayouts). إحنا ممكن ناخد عمولة لو اشتريت من اللينكات، وسعرك ما بيتغيرش. الكوبونات وشروطها من المتجر نفسه وممكن تتغير.</p>
 <p id="meta"></p></footer>
 <script>
-var LBL={temu:"تيمو",aliexpress:"علي إكسبريس",travel:"سفر وحجوزات"};
+var LBL={temu:"تيمو",aliexpress:"علي إكسبريس",travel:"سفر وحجوزات",telda:"تيلدا"};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function copyCode(b,t){if(navigator.clipboard)navigator.clipboard.writeText(t);b.textContent="اتنسخ ✓";setTimeout(function(){b.textContent="كود: "+t},1500);}
 function card(o){
