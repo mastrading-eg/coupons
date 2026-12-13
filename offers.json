@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updated": "2026-12-13",
  "app": "MAS Deals & Coupons",
  "banners": [
@@ -57,7 +57,7 @@
    "desc_en": "Get EGP 150 off your first 3 orders with invite code MASSASQ-82190 — plus EGP 60 for every friend who joins and orders.",
    "price": "خصم ١٥٠ ج.م",
    "old_price": "",
-   "image": "https://mastrading-eg.github.io/coupons/talabat-eg.jpg",
+   "image": "https://mastrading-eg.github.io/coupons/talabat-card.jpg",
    "code": "MASSASQ-82190",
    "url": "https://play.google.com/store/apps/details?id=com.talabat"
   },
