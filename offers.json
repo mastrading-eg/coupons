@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-13",
  "app": "MAS Deals & Coupons",
  "banners": [
@@ -59,7 +59,38 @@
    "old_price": "",
    "image": "https://mastrading-eg.github.io/coupons/talabat-card.jpg",
    "code": "MASSASQ-82190",
-   "url": "https://play.google.com/store/apps/details?id=com.talabat"
+   "url": "https://play.google.com/store/apps/details?id=com.talabat",
+   "featured": true
+  },
+  {
+   "id": "breadfast-eg",
+   "program": "delivery",
+   "cat": "delivery",
+   "title_ar": "Breadfast — ١٠٪ كاش باك لك و١٠٪ خصم لصاحبك",
+   "title_en": "Breadfast - 10% cash back for you and 10% off for your friend",
+   "desc_ar": "برنامج Refer & Earn: ١٠٪ كاش باك للمُحيل بحد أقصى ٥٠ جنيه، و١٠٪ خصم على أول أوردرين للمدعو بحد أقصى ٥٠ جنيه، بحد ٣ دعوات في الشهر. الأرقام من صفحة دعم Breadfast الرسمية (آخر تحديث سبتمبر ٢٠٢٣) وقابلة للتغيير.",
+   "desc_en": "Refer & Earn: 10% cash back for the referrer up to EGP 50, and 10% off the invitee's first two orders up to EGP 50, capped at 3 invites per month. Figures from Breadfast's official support page (last updated September 2023) and subject to change.",
+   "price": "",
+   "old_price": "",
+   "image": "https://mastrading-eg.github.io/coupons/breadfast-card.jpg",
+   "code": "",
+   "url": "https://www.breadfast.com/",
+   "featured": true
+  },
+  {
+   "id": "waffarx-eg",
+   "program": "apps",
+   "cat": "app",
+   "title_ar": "وفّر إكس — كاش باك على مشترياتك",
+   "title_en": "WaffarX - cash back on your shopping",
+   "desc_ar": "كاش باك على جميع المتاجر في مصر والوطن العربي، يصل إلى ١٠٪",
+   "desc_en": "Cash back on all stores in Egypt and the Arab world, up to 10%",
+   "price": "",
+   "old_price": "",
+   "image": "https://mastrading-eg.github.io/coupons/waffarx-card.jpg",
+   "code": "",
+   "url": "https://www.waffarx.com/ar-us/r/I1OSVFP0",
+   "featured": true
   },
   {
    "id": "telda-fwlapib",
