@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "updated": "2026-12-13",
  "app": "MAS Deals & Coupons",
  "banners": [
@@ -83,8 +83,8 @@
    "cat": "app",
    "title_ar": "وفّر إكس — كاش باك على مشترياتك",
    "title_en": "WaffarX - cash back on your shopping",
-   "desc_ar": "كاش باك على جميع المتاجر في مصر والوطن العربي، يصل إلى ١٠٪",
-   "desc_en": "Cash back on all stores in Egypt and the Arab world, up to 10%",
+   "desc_ar": "كاش باك على جميع المتاجر في مصر والوطن العربي، يصل إلى ١٠٪ — ٢.٥٠ دولار كاش عند التسجيل",
+   "desc_en": "Cash back on all stores in Egypt and the Arab world, up to 10% - $2.50 cash on sign-up",
    "price": "",
    "old_price": "",
    "image": "https://mastrading-eg.github.io/coupons/waffarx-card.jpg",
