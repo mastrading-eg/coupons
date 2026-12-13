@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-12-12",
+ "version": 4,
+ "updated": "2026-12-13",
  "app": "MAS Deals & Coupons",
  "banners": [
   {
@@ -47,6 +47,20 @@
   }
  ],
  "offers": [
+  {
+   "id": "talabat-eg-massasq",
+   "program": "egypt",
+   "cat": "egypt",
+   "title_ar": "طلبات — خصم ١٥٠ ج.م على أول ٣ طلبات",
+   "title_en": "Talabat — EGP 150 off your first 3 orders",
+   "desc_ar": "احصل على ١٥٠ ج.م خصم على أول ٣ طلبات باستخدام رمز الدعوة MASSASQ-82190 — و٦٠ ج.م لكل صديق ينضم ويطلب.",
+   "desc_en": "Get EGP 150 off your first 3 orders with invite code MASSASQ-82190 — plus EGP 60 for every friend who joins and orders.",
+   "price": "خصم ١٥٠ ج.م",
+   "old_price": "",
+   "image": "https://mastrading-eg.github.io/coupons/talabat-eg.jpg",
+   "code": "MASSASQ-82190",
+   "url": "https://play.google.com/store/apps/details?id=com.talabat"
+  },
   {
    "id": "telda-fwlapib",
    "program": "telda",
