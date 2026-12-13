@@ -26,6 +26,14 @@ h3{margin:0;font-size:15px}p.desc{margin:0;font-size:12px;color:var(--muted)}
 .sh.fb{border-color:#1877f2;color:#1877f2}
 footer{max-width:900px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:12px}
 .err{color:#e88;text-align:center;padding:30px}
+.slider{position:relative;overflow:hidden;border-radius:16px;border:1px solid #6b5a22;margin:0 0 16px;background:#121216}
+.slides{display:flex;direction:ltr;transition:transform .7s ease}
+.slide{min-width:100%;display:block;text-decoration:none;color:inherit;direction:rtl}
+.slide img{width:100%;height:170px;object-fit:cover;display:block}
+.slide .cap{padding:10px 12px}
+.slide .cap b{display:block;color:#f0d27a;font-size:15px;margin-bottom:2px}
+.slide .cap span{color:#9a968a;font-size:12px}
+
 .promo{display:block;text-decoration:none;border:1px solid #6b5a22;background:linear-gradient(135deg,#241d08,#121216);border-radius:14px;padding:12px 14px;margin:0 0 16px;color:var(--ink)}
 .promo b{color:var(--gold2);display:block;font-size:15px;margin-bottom:3px}
 .promo span{color:var(--muted);font-size:12px}
@@ -35,9 +43,16 @@ footer{max-width:900px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font
 <footer><p>الصفحة والتطبيق بيعرضوا عروض من برامج أفلييت (تيمو، علي إكسبريس، Travelpayouts). إحنا ممكن ناخد عمولة لو اشتريت من اللينكات، وسعرك ما بيتغيرش. الكوبونات وشروطها من المتجر نفسه وممكن تتغير.</p>
 <p id="meta"></p></footer>
 <script>
-var LBL={temu:"تيمو",aliexpress:"علي إكسبريس",travel:"سفر وحجوزات",telda:"تيلدا",egypt:"كوبونات مصر"};
+var LBL={temu:"تيمو",aliexpress:"علي إكسبريس",travel:"سفر وحجوزات",telda:"تيلدا"};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function copyCode(b,t){if(navigator.clipboard)navigator.clipboard.writeText(t);b.textContent="اتنسخ ✓";setTimeout(function(){b.textContent="كود: "+t},1500);}
+function buildSlider(list,host){if(!list||!list.length)return;var wrap=document.createElement("div");wrap.className="slider";var track=document.createElement("div");track.className="slides";
+list.forEach(function(o){var a=document.createElement("a");a.className="slide";a.href=o.url;a.target="_blank";a.rel="nofollow sponsored noopener";
+if(o.image){var im=document.createElement("img");im.src=o.image;im.alt=o.title_ar||"";im.loading="lazy";a.appendChild(im);}
+var cap=document.createElement("div");cap.className="cap";var b=document.createElement("b");b.textContent=o.title_ar||o.title_en||"";cap.appendChild(b);
+var s=document.createElement("span");s.textContent=o.desc_ar||o.desc_en||"";cap.appendChild(s);a.appendChild(cap);track.appendChild(a);});
+wrap.appendChild(track);host.insertBefore(wrap,host.firstChild);
+var i=0;if(list.length>1)setInterval(function(){i=(i+1)%list.length;track.style.transform="translateX("+(-i*100)+"%)";},5000);}
 function card(o){
   var c=el("article","card");
   if(o.image){var th=el("div","thumb");var im=document.createElement("img");im.loading="lazy";im.referrerPolicy="no-referrer";im.alt="";im.src=o.image;th.appendChild(im);c.appendChild(th);}
@@ -57,7 +72,7 @@ function card(o){
 }
 fetch("offers.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){
   var g=document.getElementById("grid");g.innerHTML="";
-  (d.offers||[]).forEach(function(o){g.appendChild(card(o))});
+  (d.offers||[]).forEach(function(o){g.appendChild(card(o))});buildSlider((d.offers||[]).filter(function(o){return o.featured;}),document.querySelector("main"));
   document.getElementById("meta").textContent="آخر تحديث: "+(d.updated||"")+" — الإصدار "+(d.version||1);
 }).catch(function(){document.getElementById("grid").innerHTML='<p class="err">مش قادر أحمّل العروض دلوقتي. جرّب تحديث الصفحة.</p>'});
 </script>
