@@ -1,6 +1,6 @@
 {
- "version": 9,
- "updated": "2026-12-13",
+ "version": 10,
+ "updated": "2026-12-15",
  "app": "MAS Deals & Coupons",
  "banners": [
   {
@@ -47,6 +47,77 @@
   }
  ],
  "offers": [
+  {
+   "id": "temu-30",
+   "program": "temu",
+   "cat": "coupon",
+   "title_ar": "خصم ٣٠٪ لمستخدم تيمو الجديد",
+   "title_en": "30% off for new Temu users",
+   "desc_ar": "نزّل تطبيق تيمو من اللينك، واستخدم الكود عند الدفع. الكود لازم يتفعّل خلال ساعة من تحميل التطبيق، والطلب يتم خلال ٣٠ يوم. الحدود بتختلف حسب البلد.",
+   "desc_en": "Download Temu from the link and use the code at checkout. The code must be redeemed within 1 hour of installing the app, and the order placed within 30 days. Limits vary by country.",
+   "price": "٣٠٪ خصم",
+   "old_price": "",
+   "image": "",
+   "code": "rfc444810",
+   "url": "https://temu.to/k/pf87lt2x3vm",
+   "featured": true
+  },
+  {
+   "id": "temu-gift-calendar",
+   "program": "temu",
+   "cat": "coupon",
+   "title_ar": "تيمو — تقويم هدايا بقيمة ١٠٠٠ دولار",
+   "title_en": "Temu — gift calendar worth $1,000",
+   "desc_ar": "لينك الهدايا الرسمي من حساب تيمو الأفلييت. الكود: rfc243553 — القيمة والعروض بتختلف حسب البلد وحسب حسابك.",
+   "desc_en": "The official gift-calendar link from the Temu affiliate account. Code: rfc243553 — value and offers vary by country and account.",
+   "price": "هدايا",
+   "old_price": "",
+   "image": "",
+   "code": "rfc243553",
+   "url": "https://temu.to/k/p32vunsg2ym"
+  },
+  {
+   "id": "temu-bundle",
+   "program": "temu",
+   "cat": "coupon",
+   "title_ar": "باقة كوبونات تيمو للمستخدم الجديد",
+   "title_en": "Temu new-user coupon bundle",
+   "desc_ar": "باقة كوبونات بتظهر تلقائيًا للمستخدم الجديد على صفحة العرض، وقيمتها تتغير حسب بلدك.",
+   "desc_en": "A coupon bundle shown automatically to new users on the offer page; the value depends on your country.",
+   "price": "كوبونات",
+   "old_price": "",
+   "image": "",
+   "code": "",
+   "url": "https://temu.to/k/pf87lt2x3vm"
+  },
+  {
+   "id": "temu-eg",
+   "program": "temu",
+   "cat": "coupon",
+   "title_ar": "خصم ٩٠٠ جنيه على طلب ٢٠٠٠ جنيه (مصر)",
+   "title_en": "EGP 900 off an EGP 2,000 order (Egypt)",
+   "desc_ar": "العرض اللي ظهر فعلًا على اللينك في النسخة المصرية. بيتغير حسب البلد، فتأكد من الصفحة قبل الدفع.",
+   "desc_en": "The offer seen on the link in the Egypt version. It changes by country, so check the page before paying.",
+   "price": "عرض مصر",
+   "old_price": "",
+   "image": "",
+   "code": "rfc444810",
+   "url": "https://temu.to/k/pf87lt2x3vm"
+  },
+  {
+   "id": "temu-zero-gifts",
+   "program": "temu",
+   "cat": "coupon",
+   "title_ar": "تيمو — هدايا ٠ دولار لمستخدم التطبيق",
+   "title_en": "Temu — $0 gifts for app users",
+   "desc_ar": "عرض لمستخدمي تطبيق تيمو فقط. الكود: rfb359179 — الشروط بتظهر جوه التطبيق وبتختلف حسب البلد.",
+   "desc_en": "App users only. Code: rfb359179 — terms appear inside the app and vary by country.",
+   "price": "هدايا",
+   "old_price": "",
+   "image": "",
+   "code": "rfb359179",
+   "url": "https://temu.to/k/p70z9lultqn"
+  },
   {
    "id": "talabat-eg-massasq",
    "program": "egypt",
@@ -105,48 +176,6 @@
    "image": "",
    "code": "FWLAPIB",
    "url": "https://referrals.telda.app/#/FWLAPIB"
-  },
-  {
-   "id": "temu-30",
-   "program": "temu",
-   "cat": "coupon",
-   "title_ar": "خصم ٣٠٪ لمستخدم تيمو الجديد",
-   "title_en": "30% off for new Temu users",
-   "desc_ar": "نزّل تطبيق تيمو من اللينك واستخدم الكود عند الدفع. الحد الأقصى للخصم ٢٤ دولار وأقل طلب ٢٠ دولار (تختلف الحدود حسب البلد).",
-   "desc_en": "Download Temu from the link and use the code at checkout. Max discount $24, min order $20 (limits vary by country).",
-   "price": "٣٠٪ خصم",
-   "old_price": "",
-   "image": "",
-   "code": "rfc444810",
-   "url": "https://temu.to/k/pf87lt2x3vm"
-  },
-  {
-   "id": "temu-bundle",
-   "program": "temu",
-   "cat": "coupon",
-   "title_ar": "باقة كوبونات تيمو للمستخدم الجديد",
-   "title_en": "Temu new-user coupon bundle",
-   "desc_ar": "باقة كوبونات بتظهر تلقائيًا للمستخدم الجديد على صفحة العرض، وقيمتها تتغير حسب بلدك.",
-   "desc_en": "A coupon bundle shown automatically to new users on the offer page; the value depends on your country.",
-   "price": "كوبونات",
-   "old_price": "",
-   "image": "",
-   "code": "",
-   "url": "https://temu.to/k/pf87lt2x3vm"
-  },
-  {
-   "id": "temu-eg",
-   "program": "temu",
-   "cat": "coupon",
-   "title_ar": "خصم ٩٠٠ جنيه على طلب ٢٠٠٠ جنيه (مصر)",
-   "title_en": "EGP 900 off an EGP 2,000 order (Egypt)",
-   "desc_ar": "العرض اللي ظهر فعلًا على اللينك في النسخة المصرية. بيتغير حسب البلد، فتأكد من الصفحة قبل الدفع.",
-   "desc_en": "The offer seen on the link in the Egypt version. It changes by country, so check the page before paying.",
-   "price": "عرض مصر",
-   "old_price": "",
-   "image": "",
-   "code": "rfc444810",
-   "url": "https://temu.to/k/pf87lt2x3vm"
   },
   {
    "id": "trav-avia",
