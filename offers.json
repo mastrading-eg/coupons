@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "updated": "2026-12-15",
  "app": "MAS Deals & Coupons",
  "banners": [
@@ -74,7 +74,8 @@
    "old_price": "",
    "image": "",
    "code": "rfc243553",
-   "url": "https://temu.to/k/p32vunsg2ym"
+   "url": "https://temu.to/k/p32vunsg2ym",
+   "featured": true
   },
   {
    "id": "temu-bundle",
@@ -130,8 +131,7 @@
    "old_price": "",
    "image": "https://mastrading-eg.github.io/coupons/talabat-card.jpg",
    "code": "MASSASQ-82190",
-   "url": "https://play.google.com/store/apps/details?id=com.talabat",
-   "featured": true
+   "url": "https://play.google.com/store/apps/details?id=com.talabat"
   },
   {
    "id": "breadfast-eg",
@@ -145,8 +145,7 @@
    "old_price": "",
    "image": "https://mastrading-eg.github.io/coupons/breadfast-card.jpg",
    "code": "om246",
-   "url": "https://brdfst.com/referrals",
-   "featured": true
+   "url": "https://brdfst.com/referrals"
   },
   {
    "id": "waffarx-eg",
@@ -160,8 +159,7 @@
    "old_price": "",
    "image": "https://mastrading-eg.github.io/coupons/waffarx-card.jpg",
    "code": "",
-   "url": "https://www.waffarx.com/ar-us/r/I1OSVFP0",
-   "featured": true
+   "url": "https://www.waffarx.com/ar-us/r/I1OSVFP0"
   },
   {
    "id": "telda-fwlapib",
